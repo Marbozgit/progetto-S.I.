@@ -1,0 +1,252 @@
+/* ==================== VARIABILI GLOBALI ==================== */
+:root {
+  --sd-blue-900: #0b3d91;
+  --sd-blue-700: #1e56c6;
+  --sd-blue-500: #3b82f6;
+  --sd-white: #ffffff;
+  --sd-muted: #6b7280;
+}
+
+/* ==================== LAYOUT PRINCIPALE ==================== */
+body.theme-bg {
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  color: var(--sd-blue-900);
+}
+
+.site-main {
+  padding-top: 24px;
+}
+
+/* ==================== NAVBAR ==================== */
+.main-navbar {
+  background: linear-gradient(90deg, var(--sd-blue-900), var(--sd-blue-700));
+  box-shadow: 0 2px 6px rgba(11,61,145,0.12);
+}
+
+.main-navbar .nav-link {
+  color: rgba(255,255,255,0.95) !important;
+}
+
+/* ==================== CARD E COMPONENTI ==================== */
+.card-sd {
+  border: 1px solid #e6eefc;
+  border-radius: 12px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card-sd:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(11,61,145,0.08);
+}
+
+/* ==================== BOTTONI ==================== */
+.btn-sd {
+  background: linear-gradient(90deg, var(--sd-blue-700), var(--sd-blue-500));
+  color: var(--sd-white);
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  border: none;
+}
+
+.btn-sd:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(59,130,246,0.12);
+}
+
+.btn-sd:active,
+.btn-sd:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59,130,246,0.12);
+}
+
+.btn-sm {
+  padding: 6px 10px;
+  font-size: 0.9rem;
+}
+
+.btn-outline-sd {
+  border: 1px solid rgba(255,255,255,0.16);
+  color: var(--sd-blue-900);
+  background: #fff;
+}
+
+.btn-register {
+  background: linear-gradient(90deg, #2657c9, #1e56c6);
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: inline-block;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  box-shadow: 0 6px 18px rgba(30,86,198,0.18);
+}
+
+.btn-register:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.98);
+}
+
+/* ==================== FORM E INPUT ==================== */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #e6eefc;
+  padding: 10px 12px;
+}
+
+.form-control:focus {
+  box-shadow: 0 6px 20px rgba(59,130,246,0.12);
+  border-color: var(--sd-blue-500);
+}
+
+/* ==================== PRODOTTI ==================== */
+.product-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eef6ff;
+  display: block;
+}
+
+.product-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.product-price {
+  color: var(--sd-blue-700);
+  font-weight: 700;
+}
+
+@media (max-width:576px) {
+  .product-image {
+    height: 180px;
+  }
+}
+
+/* ==================== PAGINE AUTH (LOGIN/REGISTER) ==================== */
+.auth-page-bg {
+  background: linear-gradient(90deg, #2f6be6, #2657c9);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4vh 2vw;
+}
+
+.auth-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 56px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(11,61,145,0.12);
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  border: 3px solid #000;
+}
+
+.auth-card h3,
+.auth-card h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.auth-card p {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.auth-card .form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--sd-blue-900);
+  font-size: 0.95rem;
+}
+
+.auth-card .form-control {
+  padding: 14px 16px;
+  border-radius: 10px;
+}
+
+.auth-card .mb-3 {
+  margin-bottom: 16px;
+}
+
+.auth-card .d-flex.justify-content-between {
+  margin-bottom: 16px;
+}
+
+.auth-title {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 40px;
+}
+
+@media (max-width:900px) {
+  .auth-page-bg {
+    padding: 6vh 6vw;
+  }
+  .auth-card {
+    max-width: 480px;
+    width: 100%;
+  }
+}
+
+/* ==================== DASHBOARD ==================== */
+.dashboard-hero {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  color: #fff;
+}
+
+.dashboard-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11,61,145,0.45), rgba(11,61,145,0.6));
+}
+
+.dashboard-hero .content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.dashboard-hero .btn-cta {
+  background: rgba(255,255,255,0.95);
+  color: var(--sd-blue-900);
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 12px 22px;
+}
+
+/* ==================== UTILITY ==================== */
+.muted {
+  color: var(--sd-muted);
+}
+
+.footer-bg {
+  background: linear-gradient(90deg, var(--sd-blue-700), var(--sd-blue-900));
+}
+
+a.small {
+  color: var(--sd-blue-700);
+  text-decoration: none;
+}
+
+a.small:hover {
+  text-decoration: underline;
+}
